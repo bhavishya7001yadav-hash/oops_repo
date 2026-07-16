@@ -72,3 +72,35 @@ class ATM {
         }
     }
 };
+
+int main() {
+    ATM user;
+    int choice;
+
+    if (user.login()==false)
+        return 0;
+
+    cin >> choice;
+
+    switch (choice) {
+        case 1:
+            user.checkBalance();
+            break;
+        case 2:
+            user.deposit();
+            break;
+        case 3:
+            user.withdraw();
+            break;
+        case 4:
+            user.changePin();
+            break;
+        case 5:
+            cout << "Thank You for using the ATM!\n";
+            break;
+        default:
+            cout << "Invalid Choice!\n";
+    }
+
+    return 0;
+}
