@@ -43,3 +43,35 @@ public:
         cout << "Marks: " << marks << endl;
     }
 };
+
+int main()
+{
+    Student s1(50);
+
+    cout << "Original Marks: " << s1.marks << endl;
+
+    // Call by Value
+    s1.callByValue(s1);
+    cout << "After Call by Value: " << s1.marks << endl;
+
+    // Call by Reference
+    s1.callByReference(s1);
+    cout << "After Call by Reference: " << s1.marks << endl;
+
+    // Call by Address
+    s1.callByAddress(&s1);
+    cout << "After Call by Address: " << s1.marks << endl;
+
+    // Inline Function
+    cout << "Square: " << s1.square(5) << endl;
+
+    // Default Argument
+    cout << "Marks after adding default value: "
+         << s1.addMarks() << endl;
+
+    // Function Overloading
+    s1.display();
+    s1.display("Rahul");
+
+    return 0;
+}
